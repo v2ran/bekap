@@ -1,7 +1,7 @@
 
 {
   "emergency": {
-    "enabled": true,
+    "enabled": false,
     "button_text": "اتصال اضطراری",
     "mode": "ping",
     "configs": [
