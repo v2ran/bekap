@@ -5,7 +5,7 @@
     "button_text": "اتصال اضطراری",
     "mode": "ping",
     "configs": [
-      "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@91.92.155.128:443?security=reality&encryption=none&pbk=yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit69.eclipsecore.is&sid=dbbdce4571ac9856#%40v2ray_6%E2%9A%A1%EF%B8%8F"
+      "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@91.92.155.12:443?security=reality&encryption=none&pbk=yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit69.eclipsecore.is&sid=dbbdce4571ac9856#%40v2ray_6%E2%9A%A1%EF%B8%8F"
     ]
   }
 }
